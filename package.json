@@ -1,0 +1,31 @@
+{
+  "name": "pigment-mix",
+  "version": "1.0.0",
+  "description": "Zero-dependency subtractive paint mixing, OKLab & RGB comparison, and CIEDE2000 perceptual color scoring for JS/TS — powering ColorMixing.co.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "color-mixing",
+    "paint-mixing",
+    "subtractive-color",
+    "ciede2000",
+    "delta-e",
+    "oklab",
+    "cielab",
+    "color-math",
+    "zero-dependency"
+  ],
+  "homepage": "https://colormixing.co/",
+  "license": "MIT"
+}
