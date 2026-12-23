@@ -5,6 +5,7 @@ Zero-dependency JavaScript library for **subtractive paint mixing**, **sRGB & OK
 Extracted from the color engine behind **[ColorMixing.co](https://colormixing.co/)** — a free browser paint mixing game and studio with a full-Retina WebGL2 palette-knife canvas.
 
 > **Try the live WebGL2 studio:** [https://colormixing.co/](https://colormixing.co/)
+> **Try the interactive 3-model demo (GitHub Pages):** [https://cydiz.github.io/pigment-mix/demo/](https://cydiz.github.io/pigment-mix/demo/)
 > **Interactive recipe guides:** [Blue + Yellow](https://colormixing.co/mix/blue-and-yellow/) · [Sage Green](https://colormixing.co/colors/sage-green/) · [Terracotta](https://colormixing.co/colors/terracotta/) · [Olive Green](https://colormixing.co/colors/olive-green/)
 
 ---
