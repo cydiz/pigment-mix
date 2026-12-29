@@ -74,7 +74,7 @@ Open `demo/index.html` with any local static server (e.g. `npx serve .` or `pyth
 - `mixOklab(colors, parts)`: Weighted Björn Ottosson OKLab perceptual blend.
 - `compareMixes(colors, parts)`: Returns `{ paint, rgb, oklab, deltaPaintVsRgb, deltaPaintVsOklab }`.
 - `hexToLab(hex)` / `deltaE2000(labA, labB)`: Full D65 CIELAB conversion and standard CIEDE2000 perceptual difference (`kL = kC = kH = 1`).
-- `matchScore(hexA, hexB)`: Maps CIEDE2000 ΔE to a 0–100% perceptual match score (used for the Daily Challenge at [ColorMixing.co](https://colormixing.co/daily/)).
+- `matchScore(hexA, hexB)`: Maps CIEDE2000 ΔE to a 0–100% perceptual match score (used for the Daily Challenge at [ColorMixing.co](https://colormixing.co/)).
 - `hexToRgb(hex)`, `rgbToHex(channels)`, `hexToHsl(hex)`, `hexToCmyk(hex)`, `colorName(hex)`: Zero-dependency utilities.
 
 ---
